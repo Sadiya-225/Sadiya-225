@@ -17,8 +17,8 @@ Environment
   PRUNE_DELETED  delete destination repos that no longer exist in the source
                  (default: true; set "false" to only report them)
   STATE_FILE     JSON file remembering how each copy was published (default: mirror-state.json)
-  MIRROR_VISIBILITY  "public" (default, legacy behaviour: every copy is public) or
-                 "match" (copies keep the source's public/private visibility)
+Visibility: new copies are always created PRIVATE. The script never makes an
+existing copy public; which copies are public is chosen by hand on GitHub.
 """
 import hashlib
 import json
@@ -44,7 +44,6 @@ FORCE_PRIVATE = {"medsync-ai"}
 TOKEN = os.environ.get("GITHUB_TOKEN", "").strip()
 DEST_TOKEN = os.environ.get("DEST_TOKEN", "").strip()
 PRUNE_DELETED = os.environ.get("PRUNE_DELETED", "true").strip().lower() != "false"
-MIRROR_VISIBILITY = os.environ.get("MIRROR_VISIBILITY", "public").strip().lower()
 
 API = "https://api.github.com"
 
@@ -174,7 +173,7 @@ def ensure_dest_repo(repo, dest_repos):
         headers=dest_headers,
         json={
             "name": repo["name"],
-            "private": repo["private"] if MIRROR_VISIBILITY == "match" else False,
+            "private": True,
             "description": repo.get("description") or "",
             "homepage": repo.get("homepage") or "",
         },
@@ -223,9 +222,9 @@ def finalize_repo_state(repo, dest_repo_name, mode="public"):
     current = r.json()
     if default_branch and current.get("default_branch") != default_branch:
         patch["default_branch"] = default_branch
-    want_private = True if mode == "private" else (repo["private"] if MIRROR_VISIBILITY == "match" else False)
-    if bool(current.get("private")) != bool(want_private):
-        patch["private"] = bool(want_private)
+    # Only ever tighten visibility; public copies are curated by hand.
+    if mode == "private" and not current.get("private"):
+        patch["private"] = True
     if bool(current.get("archived")) != bool(repo.get("archived")):
         patch["archived"] = bool(repo.get("archived"))
     if patch:

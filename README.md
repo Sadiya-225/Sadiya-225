@@ -11,7 +11,6 @@
   <a href="https://www.linkedin.com/in/sadiya-maheen-siddiqui/" target="_blank"><img src="assets/badges/linkedin.svg" alt="linkedin"/></a>
   <a href="https://github.com/Sadiya-225" target="_blank"><img src="assets/badges/github.svg" alt="github"/></a>
   <a href="https://youtube.com/@itsedutechtime9425" target="_blank"><img src="assets/badges/youtube.svg" alt="youtube"/></a>
-  <a href="https://sadiya-maheen-siddiqui.vercel.app/" target="_blank"><img src="assets/badges/portfolio.svg" alt="portfolio"/></a>
   <a href="https://www.kaggle.com/sadiyamaheensiddiqui/code" target="_blank"><img src="assets/badges/kaggle.svg" alt="kaggle"/></a>
   <a href="https://www.skills.google/public_profiles/8adabdf5-b68c-4ebe-a488-8c036fba2c94" target="_blank"><img src="assets/badges/google-skills.svg" alt="google skills"/></a>
 </p>

@@ -52,7 +52,6 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.SOURCE_GITHUB_TOKEN }}
           DEST_TOKEN: ${{ secrets.DEST_GITHUB_TOKEN }}
           PRUNE_DELETED: ${{ github.event_name == 'workflow_dispatch' && inputs.prune_deleted || 'true' }}
-          MIRROR_VISIBILITY: ${{ vars.MIRROR_VISIBILITY || 'public' }}
         run: python GitHub-Update.py
 
       - name: Save mirror state
