@@ -31,6 +31,8 @@ I am a versatile developer who easily adapts to different roles (Full Stack Web 
 Currently pursuing **B.E. in CSE @ Osmania University** (CGPA: 9.90).
 
 - Software Management Trainee @ **Deloitte** (DashVerify)
+- AI Intern @ **PTCG India** and AI/Automation Intern @ **Druva Moksh**
+- Summer Research Intern @ **IIIT Hyderabad** (Speech Processing & Behavioral Modelling)
 - Published 2 research papers: **TruthLens** (IJSREM) and **MedSync-AI** (IJAR)
 - Multi-time **National Hackathon Winner** (20+ podium finishes)
 - **Claude Certified Architect - Professional** (Anthropic)
