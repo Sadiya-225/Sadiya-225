@@ -36,6 +36,10 @@ Currently pursuing **B.E. in CSE @ Osmania University** (CGPA: 9.90).
 - **Claude Certified Architect - Professional** (Anthropic)
 - Recipient of **Gold Medals** at Osmania University
 
+**Interests:** Agentic AI, LLM Agents & MCP Servers, RAG Pipelines, Computer Vision
+
+**Ask me about:** Full-Stack Web Apps, AI Automation Workflows, Hackathons
+
 </td>
 
 <td width="45%" align="center" valign="middle" style="border: none;">
