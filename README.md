@@ -40,11 +40,7 @@ Currently pursuing **B.E. in CSE @ Osmania University** (CGPA: 9.90).
 
 </td>
 
-<td width="45%" align="center" valign="middle" style="border: none;">
-
-<img src="https://raw.githubusercontent.com/Sadiya-225/Sadiya-225/main/Stack.gif" width="380px"/>
-
-</td>
+<td width="45%" align="center" valign="middle" style="border: none;"><img src="https://raw.githubusercontent.com/Sadiya-225/Sadiya-225/main/Stack.gif" width="380px"/></td>
 </tr>
 </table>
 
